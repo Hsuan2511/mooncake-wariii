@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>全台門市集章地圖｜月餅 Wariii</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/landmark.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ===== 導覽列 ===== -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a href="../index.html" class="brand">
+                <span class="brand-en">JIU ZHEN NAN CONCEPT</span>
+                <span class="brand-name">月餅 Wariii</span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="../index.html" class="nav-link">首頁</a>
+                <a href="culture.html" class="nav-link">文化探索</a>
+                <a href="landmark.html" class="nav-link active">全台集章</a>
+                <a href="customize.html" class="nav-link">心意客製</a>
+                <a href="games.html" class="nav-link">趣味互動</a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="開啟選單">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- ===== Hero 主視覺 ===== -->
+        <section class="landmark-hero">
+
+            <div class="hero-overlay"></div>
+
+            <div class="landmark-hero-content reveal">
+
+                <p class="hero-eyebrow">JIU ZHEN NAN · STORE COLLECTION</p>
+
+                <h1>
+                    一站一印，<br>
+                    收藏每一份相遇。
+                </h1>
+
+                <p class="hero-description">
+                    從城市日常到高鐵旅行，<br>
+                    走進舊振南的每一間門市，留下專屬於你的漢餅印記。
+                </p>
+
+                <a href="#storeCollection" class="hero-button">
+                    開始探索門市
+                    <span>↓</span>
+                </a>
+
+            </div>
+
+            <div class="hero-side-text">
+                COLLECT YOUR JOURNEY
+            </div>
+
+        </section>
+
+
+        <!-- ===== 集章進度 ===== -->
+        <section class="stamp-overview">
+
+            <div class="overview-inner">
+
+                <div class="overview-title">
+                    <p class="section-eyebrow">YOUR COLLECTION</p>
+                    <h2>收藏旅程</h2>
+                    <p>每一次造訪，都是一份值得記錄的心意。</p>
+                </div>
+
+                <div class="overview-stats">
+
+                    <div class="stat-item">
+                        <span class="stat-number" id="collectedCount">0</span>
+                        <span class="stat-label">已收藏印章</span>
+                    </div>
+
+                    <div class="stat-divider"></div>
+
+                    <div class="stat-item">
+                        <span class="stat-number" id="totalCount">20</span>
+                        <span class="stat-label">全部印章</span>
+                    </div>
+
+                    <div class="stat-divider"></div>
+
+                    <div class="stat-item">
+                        <span class="stat-number" id="progressPercent">0%</span>
+                        <span class="stat-label">收藏完成度</span>
+                    </div>
+
+                </div>
+
+                <div class="progress-area">
+
+                    <div class="progress-text">
+                        <span>集章進度</span>
+                        <span id="progressText">0 / 20</span>
+                    </div>
+
+                    <div class="progress-track">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===== 門市集章主內容 ===== -->
+        <section class="store-collection section-padding" id="storeCollection">
+
+            <div class="section-heading reveal">
+
+                <p class="section-eyebrow">STORE COLLECTION</p>
+
+                <h2>探索全台門市</h2>
+
+                <p>
+                    依照地區尋找附近的舊振南門市，<br>
+                    收藏每一間門市專屬的紀念印章。
+                </p>
+
+            </div>
+
+
+            <!-- 地區篩選 -->
+            <div class="region-filter reveal">
+
+                <button class="region-btn active" data-region="all">
+                    全部門市
+                </button>
+
+                <button class="region-btn" data-region="north">
+                    北部地區
+                </button>
+
+                <button class="region-btn" data-region="central">
+                    中部地區
+                </button>
+
+                <button class="region-btn" data-region="south">
+                    南部地區
+                </button>
+
+            </div>
+
+
+            <!-- 一般門市卡片 -->
+            <div id="storeGrid" class="store-grid"></div>
+
+
+            <!-- ===== 高鐵限定集章 ===== -->
+            <section class="hsr-section">
+
+                <div class="hsr-heading reveal">
+
+                    <div>
+                        <p class="section-eyebrow">HIGH SPEED RAIL COLLECTION</p>
+
+                        <h2>高鐵旅行限定章</h2>
+
+                        <p>
+                            搭乘高鐵走訪不同城市，<br>
+                            在旅途中收藏屬於你的舊振南紀念。
+                        </p>
+                    </div>
+
+                    <div class="hsr-decoration">
+                        <span>TRAVEL</span>
+                        <strong>✦</strong>
+                        <span>COLLECT</span>
+                    </div>
+
+                </div>
+
+
+                <div id="hsrGrid" class="store-grid hsr-grid"></div>
+
+            </section>
+
+        </section>
+
+
+        <!-- ===== 集章規則 ===== -->
+        <section class="stamp-rules">
+
+            <div class="rules-inner reveal">
+
+                <div class="rules-title">
+                    <p class="section-eyebrow">HOW TO COLLECT</p>
+                    <h2>收藏方式</h2>
+                    <p>讓每一次走訪，都成為旅程的一部分。</p>
+                </div>
+
+                <div class="rules-grid">
+
+                    <div class="rule-card">
+                        <span class="rule-number">01</span>
+                        <div class="rule-icon">⌖</div>
+                        <h3>尋找門市</h3>
+                        <p>選擇想造訪的舊振南門市，查看地址與聯絡資訊。</p>
+                    </div>
+
+                    <div class="rule-card">
+                        <span class="rule-number">02</span>
+                        <div class="rule-icon">✦</div>
+                        <h3>留下印章</h3>
+                        <p>在門市完成指定互動，收集該門市專屬紀念印章。</p>
+                    </div>
+
+                    <div class="rule-card">
+                        <span class="rule-number">03</span>
+                        <div class="rule-icon">♡</div>
+                        <h3>收藏旅程</h3>
+                        <p>累積不同城市的印章，記錄每一段與漢餅相遇的回憶。</p>
+                    </div>
+
+                </div>
+
+                <p class="demo-notice">
+                    ※ 目前為網站互動展示版本，點擊「模擬集章」即可體驗收藏功能。
+                    正式活動可改由門市 QR Code 驗證集章。
+                </p>
+
+                <button class="reset-stamps-btn" id="resetStampsBtn">
+                    重設展示集章紀錄
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===== 底部 CTA ===== -->
+        <section class="landmark-cta">
+
+            <div class="cta-content reveal">
+
+                <p class="section-eyebrow">A GIFT FROM THE HEART</p>
+
+                <h2>每一份心意，<br>都值得被好好收藏。</h2>
+
+                <p>從一塊漢餅開始，讓傳統文化走進生活。</p>
+
+                <a href="culture.html" class="cta-button">
+                    探索漢餅文化
+                    <span>→</span>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+
+        <div class="footer-inner">
+
+            <div class="footer-brand">
+                <span class="footer-brand-en">JIU ZHEN NAN CONCEPT</span>
+                <h3>月餅 Wariii</h3>
+                <p>讓漢餅文化，走進每一個日常。</p>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© <span id="currentYear"></span> 月餅 Wariii</span>
+                <span>文化傳承 × 心意客製 × 趣味互動</span>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- 回到頂端 -->
+    <button class="back-to-top" id="backToTop" aria-label="回到頂端">
+        ↑
+    </button>
+
+
+    <script src="../js/landmark.js"></script>
+
+</body>
+</html>

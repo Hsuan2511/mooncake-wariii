@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LINE 禮物｜舊振南</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/festival.css">
+</head>
+
+<body>
+
+    <main class="line-gift-page">
+
+        <!-- ===== 1. LINE 禮物風格頂部導覽 ===== -->
+        <header class="line-header">
+
+            <div class="line-header-inner">
+
+                <a href="#" class="line-logo">
+                    <span class="line-logo-icon">LINE</span>
+                    <span class="line-logo-text">禮物</span>
+                </a>
+
+                <nav class="line-main-nav">
+                    <a href="#giftProducts" class="nav-active">送禮</a>
+                </nav>
+
+                <div class="line-header-right">
+
+                    <a href="../index.html" class="line-home-link">
+                        ← 返回首頁
+                    </a>
+
+                    <span class="line-demo-label">品牌活動展示</span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ===== 2. 商城內容 ===== -->
+        <section class="line-store-container">
+
+
+            <!-- 商城標題 -->
+            <div class="line-store-title">
+
+                <div class="line-breadcrumb">
+                    <span>首頁</span>
+                    <span>›</span>
+                    <span>舊振南漢餅</span>
+                </div>
+
+                <div class="line-brand-heading">
+
+                    <div class="line-brand-avatar">舊</div>
+
+                    <div>
+                        <p class="line-brand-subtitle">JOU SUN</p>
+                        <h1>舊振南</h1>
+                        <p class="line-brand-description">
+                            將傳統漢餅，送進每一個值得紀念的日常。
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ===== 3. 搜尋商品 ===== -->
+            <div class="line-search-area">
+
+                <div class="line-search-box">
+
+                    <span class="line-search-icon">⌕</span>
+
+                    <input
+                        type="text"
+                        id="giftSearchInput"
+                        placeholder="搜尋商品、禮物或送禮情境"
+                        autocomplete="off"
+                    >
+
+                    <button
+                        type="button"
+                        id="giftSearchClear"
+                        class="line-search-clear"
+                        aria-label="清除搜尋"
+                    >
+                        ×
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ===== 4. 商品分類 ===== -->
+            <div class="line-category-area">
+
+                <button class="line-category active" data-category="all">
+                    全部商品
+                </button>
+
+                <button class="line-category" data-category="graduation">
+                    畢業季
+                </button>
+
+                <button class="line-category" data-category="valentine">
+                    情人節
+                </button>
+
+                <button class="line-category" data-category="limited">
+                    限定好禮
+                </button>
+
+            </div>
+
+            <!-- ===== 5. 6. 活動橫幅 (不要了)===== -->
+
+            <!-- ===== 7. 商品列表 ===== -->
+            <section class="line-products-section" id="giftProducts">
+
+                <div class="line-products-heading">
+
+                    <div>
+                        <h2 id="giftProductTitle">精選送禮好物</h2>
+                        <p>挑選一份心意，送給重要的人。</p>
+                    </div>
+
+                    <span id="giftProductCount">共 4 件商品</span>
+
+                </div>
+
+
+                <!-- 商品排序 -->
+                <div class="line-product-toolbar">
+
+                    <span>商品列表</span>
+
+                    <span class="line-product-sort">
+                        精選推薦
+                    </span>
+
+                </div>
+
+
+                <!-- 商品卡片由 JavaScript 產生 -->
+                <div class="line-product-grid" id="giftProductGrid"></div>
+
+
+                <!-- 無搜尋結果 -->
+                <div class="line-empty-state" id="giftEmptyState" hidden>
+
+                    <div class="line-empty-icon">⌕</div>
+
+                    <h3>沒有找到相關商品</h3>
+
+                    <p>換個關鍵字，看看其他送禮好物吧！</p>
+
+                    <button type="button" id="giftResetButton">
+                        查看全部商品
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- ===== 8. 品牌說明 ===== -->
+            <section class="line-brand-footer">
+
+                <div class="line-brand-footer-logo">舊振南</div>
+
+                <p>
+                    讓漢餅走進生活，讓每一份心意都有值得被記住的時刻。
+                </p>
+
+                <span>本頁為 LINE 禮物風格模擬展示，非官方購物平台。</span>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <!-- ===== 9. 商品詳情視窗 ===== -->
+    <div class="line-detail-modal" id="giftModal" aria-hidden="true">
+
+        <div class="line-detail-overlay" id="giftModalOverlay"></div>
+
+        <section
+            class="line-detail-panel"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="giftModalTitle"
+        >
+
+            <button
+                type="button"
+                class="line-detail-close"
+                id="giftModalClose"
+                aria-label="關閉商品詳情"
+            >
+                ×
+            </button>
+
+
+            <!-- 詳情商品圖片 -->
+            <div class="line-detail-image-wrap">
+
+                <img
+                    src=""
+                    alt="商品圖片"
+                    id="giftModalImage"
+                >
+
+                <span class="line-detail-badge" id="giftModalBadge"></span>
+
+            </div>
+
+
+            <!-- 商品資訊 -->
+            <div class="line-detail-content">
+
+                <div class="line-detail-brand">
+                    <span class="line-detail-brand-icon">舊</span>
+                    <span>舊振南 JOU SUN</span>
+                </div>
+
+
+                <h2 id="giftModalTitle"></h2>
+
+                <div class="line-detail-price">
+                    <span>NT$</span>
+                    <strong id="giftModalPrice"></strong>
+                </div>
+
+
+                <div class="line-detail-divider"></div>
+
+
+                <!-- 商品描述 -->
+                <section class="line-detail-section">
+
+                    <h3>商品介紹</h3>
+
+                    <p id="giftModalDescription"></p>
+
+                </section>
+
+
+                <!-- 商品內容 -->
+                <section class="line-detail-section">
+
+                    <h3>商品內容</h3>
+
+                    <p id="giftModalContents"></p>
+
+                </section>
+
+
+                <!-- 包裝特色 -->
+                <section class="line-detail-section">
+
+                    <h3>包裝特色</h3>
+
+                    <p id="giftModalPackaging"></p>
+
+                </section>
+
+
+                <!-- 適合送禮情境 -->
+                <section class="line-detail-section">
+
+                    <h3>適合送給</h3>
+
+                    <p id="giftModalOccasion"></p>
+
+                </section>
+
+
+                <!-- 送禮理念 -->
+                <div class="line-detail-message">
+                    <span>♡</span>
+                    <p>每一份禮物，都藏著想傳達的心意。</p>
+                </div>
+
+
+                <!-- 模擬提示 -->
+                <div class="line-detail-demo-note">
+                    此頁為商品展示模擬，未提供實際購買及付款功能。
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <script src="../js/festival.js"></script>
+
+</body>
+
+</html>

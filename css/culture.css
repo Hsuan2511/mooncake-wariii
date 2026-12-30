@@ -1,0 +1,680 @@
+
+/* =========================================
+   Wariii｜文化探索分支
+   Culture Page Stylesheet
+========================================= */
+
+
+/* ===== 01. 文化首頁主視覺 ===== */
+
+.culture-hero {
+    position: relative;
+    min-height: 650px;
+    padding: 150px 9% 100px;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+
+.culture-hero-bg {
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle at 80% 50%,
+            rgba(190, 151, 101, 0.23),
+            transparent 30%
+        ),
+        linear-gradient(
+            110deg,
+            #F2E9DC,
+            #F8F5EF
+        );
+}
+
+
+.culture-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 680px;
+}
+
+
+.breadcrumb {
+    display: flex;
+    gap: 12px;
+
+    margin-bottom: 45px;
+
+    font-size: 10px;
+    color: #9B8A7C;
+}
+
+
+.breadcrumb a:hover {
+    color: var(--red);
+}
+
+
+.culture-eyebrow {
+    display: block;
+    margin-bottom: 25px;
+
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+
+.culture-hero h1 {
+    font-family: var(--serif);
+    font-size: clamp(43px, 5vw, 67px);
+    line-height: 1.65;
+    letter-spacing: 3px;
+}
+
+
+.culture-hero h1 span {
+    color: var(--red);
+}
+
+
+.culture-hero-content > p {
+    margin-top: 25px;
+
+    color: var(--text-light);
+    font-size: 12px;
+    line-height: 2.6;
+    letter-spacing: 1px;
+}
+
+
+.culture-hero-button {
+    display: inline-flex;
+    gap: 30px;
+    align-items: center;
+
+    margin-top: 35px;
+    padding-bottom: 12px;
+
+    border-bottom: 1px solid var(--gold);
+
+    font-size: 11px;
+    color: var(--red);
+
+    transition: var(--transition);
+}
+
+
+.culture-hero-button:hover {
+    gap: 42px;
+}
+
+
+.culture-hero-side {
+    position: absolute;
+    right: 5%;
+    top: 50%;
+
+    transform: translateY(-50%) rotate(90deg);
+
+    color: #A78C6D;
+    font-size: 8px;
+    letter-spacing: 4px;
+}
+
+
+/* ===== 02. 文化介紹 ===== */
+
+.culture-intro {
+    background: var(--white);
+}
+
+
+.culture-intro-heading {
+    max-width: 760px;
+    margin: auto;
+    text-align: center;
+}
+
+
+.culture-intro-heading h2 {
+    font-family: var(--serif);
+    font-size: clamp(29px, 3.5vw, 43px);
+    line-height: 1.8;
+    letter-spacing: 2px;
+}
+
+
+.culture-intro-heading h2 span {
+    color: var(--red);
+}
+
+
+.culture-intro-heading p {
+    max-width: 600px;
+    margin: 22px auto 0;
+
+    color: var(--text-light);
+    font-size: 11px;
+    line-height: 2.6;
+}
+
+
+.culture-values {
+    max-width: 1050px;
+    margin: 80px auto 0;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+.culture-value {
+    position: relative;
+    padding: 40px 30px;
+
+    background: #F8F5EF;
+    border: 1px solid var(--border);
+
+    text-align: center;
+
+    transition: var(--transition);
+}
+
+
+.culture-value:hover {
+    transform: translateY(-8px);
+    background: #F3EADF;
+}
+
+
+.value-number {
+    position: absolute;
+    top: 20px;
+    left: 22px;
+
+    color: var(--gold);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+
+.value-symbol {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+
+    color: var(--red);
+    font-family: var(--serif);
+    font-size: 29px;
+}
+
+
+.culture-value h3 {
+    margin-bottom: 14px;
+
+    font-family: var(--serif);
+    font-size: 18px;
+}
+
+
+.culture-value p {
+    color: var(--text-light);
+    font-size: 10px;
+    line-height: 2.3;
+}
+
+
+/* ===== 03. 文化體驗區 ===== */
+
+.culture-experience {
+    background: var(--cream);
+}
+
+
+.culture-section-heading {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+
+.culture-section-heading h2 {
+    font-family: var(--serif);
+    font-size: clamp(30px, 3.5vw, 43px);
+    line-height: 1.8;
+    letter-spacing: 2px;
+}
+
+
+.culture-section-heading h2 span {
+    color: var(--red);
+}
+
+
+.culture-section-heading p {
+    margin-top: 15px;
+
+    color: var(--text-light);
+    font-size: 11px;
+}
+
+
+.culture-feature-grid {
+    max-width: 1150px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+
+.culture-feature {
+    background: var(--white);
+    border: 1px solid var(--border);
+
+    transition: var(--transition);
+}
+
+
+.culture-feature:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(57, 44, 40, 0.08);
+}
+
+
+.feature-image {
+    position: relative;
+    height: 300px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+
+.quiz-image {
+    background:
+        radial-gradient(
+            circle at center,
+            #E2C49D,
+            #C9A77E 65%,
+            #A77B58
+        );
+}
+
+
+.landmark-image {
+    background:
+        linear-gradient(
+            135deg,
+            #6F3933,
+            #A45D4F
+        );
+}
+
+
+.feature-number {
+    position: absolute;
+    top: 22px;
+    left: 25px;
+
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+
+.quiz-mooncake {
+    width: 175px;
+    height: 175px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            #E6C38D,
+            #BD844A
+        );
+
+    border: 8px double #F1D8AB;
+
+    box-shadow:
+        0 20px 40px rgba(66, 39, 20, 0.25),
+        inset 0 0 0 8px #D8AD75;
+
+    transition: transform 0.5s ease;
+}
+
+
+.culture-feature:hover .quiz-mooncake {
+    transform: rotate(12deg);
+}
+
+
+.quiz-mooncake span {
+    color: #FFF0CE;
+    font-family: var(--serif);
+    font-size: 60px;
+}
+
+
+.landmark-symbol {
+    width: 175px;
+    height: 175px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #D6B98E;
+    border-radius: 50%;
+
+    background: rgba(246, 231, 205, 0.1);
+
+    color: #F3DDB7;
+    font-family: var(--serif);
+    font-size: 65px;
+
+    transition: transform 0.5s ease;
+}
+
+
+.culture-feature:hover .landmark-symbol {
+    transform: scale(1.08);
+}
+
+
+.feature-image-caption {
+    position: absolute;
+    bottom: 20px;
+    right: 25px;
+
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+
+.feature-content {
+    padding: 35px;
+}
+
+
+.feature-category {
+    color: var(--gold);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+
+.feature-content h3 {
+    margin: 15px 0;
+
+    font-family: var(--serif);
+    font-size: 24px;
+    font-weight: 600;
+}
+
+
+.feature-content p {
+    min-height: 60px;
+
+    color: var(--text-light);
+    font-size: 11px;
+    line-height: 2.4;
+}
+
+
+.feature-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin-top: 22px;
+}
+
+
+.feature-tags span {
+    padding: 7px 12px;
+
+    background: #F4EEE5;
+    color: #927A63;
+
+    font-size: 9px;
+}
+
+
+.feature-button {
+    width: 100%;
+    margin-top: 28px;
+    padding: 16px 0;
+
+    display: flex;
+    justify-content: space-between;
+
+    border-top: 1px solid var(--border);
+
+    color: var(--red);
+    font-size: 11px;
+
+    transition: var(--transition);
+}
+
+
+.feature-button:hover {
+    padding-left: 8px;
+}
+
+
+.feature-button span {
+    font-size: 17px;
+}
+
+
+/* ===== 04. 品牌引言 ===== */
+
+.culture-quote {
+    padding: 110px 8%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #632B28,
+            #47201F
+        );
+
+    color: white;
+    text-align: center;
+}
+
+
+.quote-inner {
+    max-width: 800px;
+    margin: auto;
+}
+
+
+.quote-mark {
+    display: block;
+
+    color: #C7A675;
+    font-family: Georgia, serif;
+    font-size: 90px;
+    line-height: 1;
+}
+
+
+.quote-inner .section-en {
+    color: #D0B78F;
+}
+
+
+.quote-inner h2 {
+    margin: 25px 0 35px;
+
+    font-family: var(--serif);
+    font-size: clamp(27px, 3.5vw, 40px);
+    line-height: 1.9;
+    letter-spacing: 2px;
+}
+
+
+.quote-inner h2 span {
+    color: #D8B98D;
+}
+
+
+.quote-bottom {
+    color: #C7A675;
+    font-size: 8px;
+    letter-spacing: 3px;
+}
+
+
+/* ===== 05. 底部導引 ===== */
+
+.culture-bottom {
+    background: #EEE5D8;
+    text-align: center;
+}
+
+
+.culture-bottom h2 {
+    font-family: var(--serif);
+    font-size: clamp(27px, 3.5vw, 40px);
+    line-height: 1.8;
+}
+
+
+.culture-bottom p {
+    margin: 18px 0 35px;
+
+    color: var(--text-light);
+    font-size: 11px;
+}
+
+
+.culture-bottom-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+
+.culture-outline-button {
+    min-height: 52px;
+    padding: 0 25px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+
+    border: 1px solid var(--red);
+    color: var(--red);
+
+    font-size: 11px;
+    transition: var(--transition);
+}
+
+
+.culture-outline-button:hover {
+    background: var(--red);
+    color: white;
+}
+
+
+/* ===== 06. 平板版 ===== */
+
+@media (max-width: 1000px) {
+
+    .culture-hero {
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+
+    .culture-values {
+        gap: 15px;
+    }
+
+    .culture-value {
+        padding: 35px 18px;
+    }
+
+}
+
+
+/* ===== 07. 手機版 ===== */
+
+@media (max-width: 768px) {
+
+    .culture-hero {
+        min-height: 590px;
+        padding: 120px 7% 80px;
+    }
+
+    .culture-hero h1 {
+        font-size: 42px;
+    }
+
+    .culture-hero-side {
+        display: none;
+    }
+
+    .culture-values {
+        grid-template-columns: 1fr;
+        margin-top: 45px;
+    }
+
+    .culture-feature-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .feature-image {
+        height: 250px;
+    }
+
+    .feature-content {
+        padding: 28px 23px;
+    }
+
+    .feature-content h3 {
+        font-size: 21px;
+    }
+
+    .culture-quote {
+        padding: 85px 7%;
+    }
+
+    .culture-bottom-buttons {
+        flex-direction: column;
+    }
+
+    .culture-bottom-buttons a {
+        width: 100%;
+    }
+
+}

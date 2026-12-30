@@ -1,0 +1,1338 @@
+
+/* =========================================
+   月餅 Wariii｜趣味遊戲
+   Games Page
+========================================= */
+
+
+/* ===== 1. 頁面基本設定 ===== */
+
+.games-page {
+    background: #F8F5EF;
+    color: #3E2925;
+    font-family: "Noto Sans TC", sans-serif;
+}
+
+.games-page h1,
+.games-page h2,
+.games-page h3,
+.games-page .brand-name {
+    font-family: "Noto Serif TC", serif;
+}
+
+.games-page * {
+    box-sizing: border-box;
+}
+
+.games-page a {
+    text-decoration: none;
+}
+
+
+/* ===== 2. 導覽列 ===== */
+
+.games-page .navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(248, 245, 239, 0.96);
+    border-bottom: 1px solid rgba(182, 149, 98, 0.25);
+    backdrop-filter: blur(12px);
+}
+
+.games-page .nav-container {
+    width: min(1200px, 90%);
+    min-height: 82px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.games-page .brand {
+    display: flex;
+    flex-direction: column;
+    color: #54201F;
+}
+
+.games-page .brand-en {
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.games-page .brand-name {
+    font-size: 21px;
+    letter-spacing: 2px;
+}
+
+.games-page .nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.games-page .nav-link {
+    color: #5A4840;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.games-page .nav-link:hover,
+.games-page .nav-link.active {
+    color: #8B3832;
+}
+
+.games-page .menu-toggle {
+    display: none;
+}
+
+
+/* ===== 3. 共用按鈕 ===== */
+
+.games-page .gold-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    min-height: 50px;
+    padding: 0 27px;
+    background: #78312F;
+    color: #FFFDF9;
+    border: 1px solid #78312F;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.games-page .gold-button:hover {
+    background: #54201F;
+    border-color: #54201F;
+    transform: translateY(-2px);
+}
+
+.games-page .gold-button span {
+    font-size: 18px;
+}
+
+
+/* ===== 4. 共用標題 ===== */
+
+.games-page .section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.games-page .section-en {
+    color: #B08D5B;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+}
+
+.games-page .section-heading h2 {
+    font-size: clamp(25px, 3vw, 34px);
+    font-weight: 500;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.games-page .section-heading > p:last-child {
+    color: #897A6F;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* ===== 5. 主視覺 ===== */
+
+.games-hero {
+    min-height: 620px;
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    align-items: center;
+    gap: 40px;
+    padding: 80px max(8%, calc((100% - 1120px) / 2));
+    background:
+        linear-gradient(110deg, #F8F5EF 0%, #F4EDE2 100%);
+    overflow: hidden;
+}
+
+.games-hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.games-hero-content .section-en {
+    color: #A98555;
+    letter-spacing: 4px;
+    font-size: 11px;
+    margin-bottom: 27px;
+}
+
+.games-hero h1 {
+    color: #54201F;
+    font-size: clamp(36px, 5vw, 57px);
+    line-height: 1.55;
+    letter-spacing: 3px;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.games-hero h1 span {
+    color: #9A6D4B;
+}
+
+.games-hero-description {
+    color: #786A60;
+    font-size: 14px;
+    line-height: 2.2;
+    margin-bottom: 35px;
+}
+
+.games-hero-decoration {
+    min-height: 400px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-circle {
+    width: 360px;
+    height: 360px;
+    border: 1px solid rgba(182, 149, 98, 0.45);
+    border-radius: 50%;
+    position: absolute;
+}
+
+.hero-circle::before {
+    content: "";
+    position: absolute;
+    inset: 22px;
+    border: 1px solid rgba(182, 149, 98, 0.35);
+    border-radius: 50%;
+}
+
+.hero-card {
+    width: 235px;
+    min-height: 320px;
+    padding: 30px 25px;
+    background: #78312F;
+    color: #F8F0E2;
+    border: 1px solid #C6A66F;
+    outline: 1px solid rgba(198, 166, 111, 0.65);
+    outline-offset: 7px;
+    box-shadow: 15px 20px 40px rgba(75, 35, 29, 0.18);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(3deg);
+}
+
+.hero-card-en {
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.hero-card-line {
+    width: 55px;
+    height: 1px;
+    background: #C6A66F;
+    margin: 24px 0;
+}
+
+.hero-card-title {
+    font-family: "Noto Serif TC", serif;
+    font-size: 38px;
+    letter-spacing: 8px;
+    writing-mode: vertical-rl;
+    margin: 0;
+}
+
+.hero-card-subtitle {
+    font-family: "Noto Serif TC", serif;
+    font-size: 15px;
+    letter-spacing: 4px;
+    margin-top: 22px;
+}
+
+.hero-card-bottom {
+    font-size: 8px;
+    letter-spacing: 2px;
+    margin-top: 30px;
+}
+
+
+/* ===== 6. 遊戲列表 ===== */
+
+.game-list-section {
+    padding: 110px 5%;
+    max-width: 1240px;
+    margin: auto;
+}
+
+.game-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.game-card {
+    min-height: 365px;
+    position: relative;
+    padding: 35px 28px;
+    background: #FFFDF9;
+    border: 1px solid #E7DCCB;
+    overflow: hidden;
+    transition: 0.35s;
+}
+
+.game-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(79, 48, 37, 0.09);
+    border-color: #B69562;
+}
+
+.game-card-number {
+    color: #B69562;
+    font-family: "Noto Serif TC", serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.game-card-content {
+    position: relative;
+    z-index: 2;
+}
+
+.game-card-en {
+    color: #B69562;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.game-card h3 {
+    font-size: 23px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: #54201F;
+    margin-bottom: 18px;
+}
+
+.game-card-content > p:not(.game-card-en) {
+    color: #83756B;
+    font-size: 12px;
+    line-height: 2.1;
+    max-width: 270px;
+    margin-bottom: 25px;
+}
+
+.text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    color: #78312F;
+    font-size: 12px;
+    border-bottom: 1px solid #B69562;
+    padding-bottom: 7px;
+}
+
+.text-link span {
+    font-size: 17px;
+}
+
+/* ===== 7. 遊戲卡片裝飾 ===== */
+
+.game-card-decoration {
+    position: absolute;
+    right: 25px;
+    bottom: 25px;
+    opacity: 0.9;
+}
+
+.fortune-paper,
+.scratch-paper {
+    width: 90px;
+    height: 125px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 5px 8px 15px rgba(60, 35, 25, 0.12);
+}
+
+.fortune-paper {
+    background: #78312F;
+    color: #F5E8CF;
+    border: 1px solid #C5A46D;
+    outline: 1px solid #C5A46D;
+    outline-offset: 4px;
+    transform: rotate(8deg);
+}
+
+.fortune-paper span {
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.fortune-paper strong {
+    font-family: "Noto Serif TC", serif;
+    font-size: 30px;
+    margin: 8px 0;
+    letter-spacing: 5px;
+}
+
+.scratch-paper {
+    background: #E8DDCA;
+    color: #78312F;
+    border: 1px solid #C5A46D;
+    transform: rotate(-8deg);
+}
+
+.scratch-paper span {
+    font-size: 7px;
+    letter-spacing: 1px;
+}
+
+.scratch-paper strong {
+    font-family: "Noto Serif TC", serif;
+    font-size: 40px;
+    margin: 5px;
+}
+
+/* ===== 8. 解憂運勢籤區域 ===== */
+
+.fortune-section {
+    padding: 110px 5% 120px;
+    background: #F0E8DC;
+}
+
+.fortune-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.fortune-stage {
+    background: #FFFDF9;
+    border: 1px solid #E2D4C1;
+    padding: 55px 35px;
+    min-height: 470px;
+}
+
+.fortune-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.fortune-seal {
+    width: 58px;
+    height: 58px;
+    border: 1px solid #B69562;
+    color: #78312F;
+    font-family: "Noto Serif TC", serif;
+    font-size: 29px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 28px;
+    transform: rotate(45deg);
+}
+
+.fortune-seal::first-letter {
+    transform: rotate(-45deg);
+}
+
+.fortune-intro-title {
+    font-family: "Noto Serif TC", serif;
+    color: #54201F;
+    font-size: 21px;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.fortune-intro-description {
+    color: #897A6F;
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+
+
+/* ===== 9. Z 世代心情選擇 ===== */
+
+.mood-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 13px;
+    width: min(100%, 760px);
+    margin-bottom: 35px;
+}
+
+.mood-button {
+    min-height: 82px;
+    padding: 14px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    background: #FFFDF9;
+    border: 1px solid #E2D4C1;
+
+    color: #54201F;
+    font-family: "Noto Sans TC", sans-serif;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.mood-button span {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    line-height: 1.5;
+}
+
+.mood-button small {
+    color: #9A897B;
+    font-size: 10px;
+    font-weight: 300;
+    line-height: 1.5;
+}
+
+.mood-button:hover {
+    border-color: #B69562;
+    background: #F8F2E8;
+    transform: translateY(-2px);
+}
+
+.mood-button.selected {
+    background: #78312F;
+    border-color: #78312F;
+    color: #FFFDF9;
+    box-shadow: 0 5px 14px rgba(120, 49, 47, 0.16);
+}
+
+.mood-button.selected small {
+    color: #E9D6BA;
+}
+
+.mood-button:focus-visible {
+    outline: 2px solid #B69562;
+    outline-offset: 3px;
+}
+
+
+/* ===== 心情選項手機版 ===== */
+
+@media (max-width: 650px) {
+
+    .mood-options {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .mood-button {
+        min-height: 78px;
+        padding: 12px 8px;
+    }
+
+    .mood-button span {
+        font-size: 12px;
+    }
+
+    .mood-button small {
+        font-size: 9px;
+    }
+
+}
+
+
+
+/* ===== 10. 抽籤按鈕 ===== */
+
+.draw-button {
+    min-width: 210px;
+    min-height: 48px;
+    padding: 0 25px;
+    background: #78312F;
+    border: 1px solid #78312F;
+    color: #FFFDF9;
+    font-family: inherit;
+    font-size: 13px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.draw-button:hover:not(:disabled) {
+    background: #54201F;
+    transform: translateY(-2px);
+}
+
+.draw-button:disabled {
+    background: #B8AAA0;
+    border-color: #B8AAA0;
+    cursor: not-allowed;
+}
+
+
+/* ===== 11. 抽籤結果 ===== */
+
+.fortune-result {
+    max-width: 500px;
+    margin: auto;
+    text-align: center;
+}
+
+.result-label {
+    color: #B69562;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.result-card {
+    padding: 35px 35px 25px;
+    background: #78312F;
+    color: #F7EEDC;
+    border: 1px solid #C5A46D;
+    outline: 1px solid #C5A46D;
+    outline-offset: 5px;
+    box-shadow: 0 12px 30px rgba(70, 33, 28, 0.14);
+}
+
+.result-card-top,
+.result-card-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+.result-card-line {
+    height: 1px;
+    background: rgba(210, 181, 127, 0.65);
+    margin: 20px 0;
+}
+
+.result-level {
+    color: #D8BD8D;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.result-title {
+    font-family: "Noto Serif TC", serif;
+    font-size: 35px;
+    font-weight: 500;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.result-poem {
+    font-family: "Noto Serif TC", serif;
+    font-size: 15px;
+    line-height: 2.2;
+    letter-spacing: 2px;
+    white-space: pre-line;
+}
+
+.result-message {
+    color: #F0DFBF;
+    font-size: 12px;
+    line-height: 2.2;
+    margin: 22px 0;
+}
+
+.result-recommendation {
+    padding: 18px 12px;
+    background: rgba(255, 253, 249, 0.08);
+    border: 1px solid rgba(210, 181, 127, 0.45);
+    margin-bottom: 25px;
+}
+
+.recommendation-label {
+    display: block;
+    color: #D8BD8D;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.result-recommendation strong {
+    display: block;
+    font-family: "Noto Serif TC", serif;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.result-recommendation p {
+    color: #E7D6B9;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.result-card-bottom {
+    color: #D8BD8D;
+}
+
+.result-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 35px;
+}
+
+.draw-again-button,
+.share-button {
+    min-height: 43px;
+    padding: 0 20px;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.draw-again-button {
+    background: #78312F;
+    border: 1px solid #78312F;
+    color: #FFFDF9;
+}
+
+.share-button {
+    background: transparent;
+    border: 1px solid #B69562;
+    color: #78312F;
+}
+
+.draw-again-button:hover,
+.share-button:hover {
+    transform: translateY(-2px);
+}
+
+.fortune-note {
+    text-align: center;
+    color: #978779;
+    font-size: 10px;
+    margin-top: 25px;
+}
+
+
+/* ===== 12. 結尾 ===== */
+
+.games-ending {
+    padding: 100px 20px;
+    text-align: center;
+    background: #54201F;
+    color: #F8F5EF;
+}
+
+.games-ending .section-en {
+    color: #C5A46D;
+    letter-spacing: 3px;
+    font-size: 10px;
+    margin-bottom: 25px;
+}
+
+.games-ending h2 {
+    font-size: clamp(25px, 3vw, 35px);
+    line-height: 1.9;
+    letter-spacing: 3px;
+    font-weight: 400;
+    margin-bottom: 35px;
+}
+
+.games-ending .gold-button {
+    background: transparent;
+    border-color: #C5A46D;
+    color: #F8F5EF;
+}
+
+.games-ending .gold-button:hover {
+    background: #78312F;
+}
+
+
+/* ===== 13. Footer ===== */
+
+.games-page .footer {
+    padding: 40px 20px;
+    background: #3D211F;
+    color: #E9DDCC;
+    text-align: center;
+}
+
+.footer-brand {
+    font-family: "Noto Serif TC", serif;
+    font-size: 20px;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+.footer-en {
+    color: #B69562;
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.footer-copy {
+    color: #B7A89A;
+    font-size: 10px;
+}
+
+
+/* ===== 14. 回到頂部 ===== */
+
+.games-page .back-to-top {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 42px;
+    height: 42px;
+    border: 1px solid #B69562;
+    background: #78312F;
+    color: #FFFDF9;
+    font-size: 20px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+}
+
+.games-page .back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* ===== 15. 平板版 ===== */
+
+@media (max-width: 900px) {
+
+    .games-hero {
+        grid-template-columns: 1fr 0.7fr;
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .hero-circle {
+        width: 280px;
+        height: 280px;
+    }
+
+    .game-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* ===== 16. 手機版 ===== */
+
+@media (max-width: 650px) {
+
+    .games-page .nav-container {
+        min-height: 70px;
+    }
+
+    .games-page .nav-menu {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        padding: 25px;
+        background: #F8F5EF;
+        border-bottom: 1px solid #E2D4C1;
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    .games-page .nav-menu.open {
+        display: flex;
+    }
+
+    .games-page .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        border: 0;
+        background: transparent;
+        cursor: pointer;
+    }
+
+    .games-page .menu-toggle span {
+        width: 23px;
+        height: 1px;
+        background: #78312F;
+    }
+
+    .games-hero {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 75px 7%;
+    }
+
+    .games-hero h1 {
+        font-size: 38px;
+    }
+
+    .games-hero-decoration {
+        width: 100%;
+        min-height: 330px;
+    }
+
+    .hero-circle {
+        width: 270px;
+        height: 270px;
+    }
+
+    .hero-card {
+        width: 205px;
+        min-height: 280px;
+    }
+
+    .game-list-section {
+        padding: 75px 6%;
+    }
+
+    .game-cards {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .game-card {
+        min-height: 330px;
+    }
+
+    .fortune-section {
+        padding: 75px 5%;
+    }
+
+    .fortune-stage {
+        padding: 45px 18px;
+    }
+
+    .mood-options {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .fortune-intro-title {
+        font-size: 18px;
+    }
+
+    .result-card {
+        padding: 28px 20px 22px;
+    }
+
+    .result-title {
+        font-size: 29px;
+    }
+
+    .result-poem {
+        font-size: 13px;
+    }
+
+    .result-actions {
+        flex-direction: column;
+    }
+
+    .result-actions button {
+        width: 100%;
+    }
+
+    .games-ending {
+        padding: 75px 20px;
+    }
+
+}
+
+
+/* =========================================
+   月餅 Wariii｜幸運刮刮卡
+========================================= */
+
+
+/* ===== 1. 刮刮卡區域 ===== */
+
+.scratch-section {
+    padding: 110px 5% 120px;
+    background: #F8F5EF;
+}
+
+.scratch-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.scratch-intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.scratch-intro-en {
+    color: #B69562;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.scratch-intro h3 {
+    color: #54201F;
+    font-family: "Noto Serif TC", serif;
+    font-size: 22px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.scratch-intro > p:last-child {
+    color: #897A6F;
+    font-size: 12px;
+    line-height: 2;
+}
+
+
+/* ===== 2. 刮刮卡外框 ===== */
+
+.scratch-card-wrapper {
+    width: min(100%, 540px);
+    margin: 0 auto;
+    padding: 12px;
+    background: #E9DDC9;
+    border: 1px solid #C5A46D;
+    box-shadow: 0 15px 40px rgba(70, 33, 28, 0.12);
+}
+
+.scratch-card {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1.65 / 1;
+    overflow: hidden;
+    background: #78312F;
+    border: 1px solid #C5A46D;
+    isolation: isolate;
+}
+
+
+/* ===== 3. 刮開後的獎項 ===== */
+
+.scratch-prize {
+    position: absolute;
+    inset: 0;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #F7EEDC;
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(197, 164, 109, 0.16),
+            transparent 70%
+        ),
+        #78312F;
+}
+
+.scratch-prize::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border: 1px solid rgba(197, 164, 109, 0.7);
+    pointer-events: none;
+}
+
+.scratch-prize-en {
+    color: #D8BD8D;
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.scratch-prize-line {
+    width: 45px;
+    height: 1px;
+    background: #C5A46D;
+    margin: 5px 0 15px;
+}
+
+.scratch-prize-label {
+    color: #D8BD8D;
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.scratch-prize h3 {
+    font-family: "Noto Serif TC", serif;
+    font-size: clamp(22px, 4vw, 32px);
+    font-weight: 500;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.scratch-prize > p:not(.scratch-prize-en):not(.scratch-prize-label) {
+    color: #F0DFBF;
+    font-size: 12px;
+    line-height: 1.9;
+    max-width: 330px;
+}
+
+.scratch-prize-bottom {
+    position: absolute;
+    bottom: 22px;
+    left: 30px;
+    right: 30px;
+    display: flex;
+    justify-content: space-between;
+    color: #D8BD8D;
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+
+/* ===== 4. Canvas 刮刮圖層 ===== */
+
+#scratchCanvas {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    cursor: crosshair;
+    touch-action: none;
+}
+
+
+/* ===== 5. 刮刮卡表面提示 ===== */
+
+.scratch-cover-hint {
+    position: absolute;
+    z-index: 3;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    pointer-events: none;
+    color: #78312F;
+    text-align: center;
+    padding: 15px;
+}
+
+.scratch-cover-en {
+    font-size: 9px;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.scratch-cover-symbol {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #A98A58;
+
+    font-family: "Noto Serif TC", serif;
+    font-size: 43px;
+    line-height: 1;
+
+    color: #78312F;
+    margin-bottom: 12px;
+}
+
+.scratch-cover-title {
+    font-family: "Noto Serif TC", serif;
+    font-size: 21px;
+    letter-spacing: 5px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.scratch-cover-description {
+    color: #8D704A;
+    font-size: 8px;
+    letter-spacing: 3px;
+    line-height: 1.8;
+}
+
+
+/* ===== 6. 刮刮操作提示 ===== */
+
+.scratch-instruction {
+    text-align: center;
+    color: #897A6F;
+    font-size: 12px;
+    margin-top: 25px;
+    line-height: 1.9;
+}
+
+.scratch-instruction span {
+    color: #B69562;
+    margin-right: 7px;
+}
+
+
+/* ===== 7. 刮開進度 ===== */
+
+.scratch-progress-area {
+    width: min(100%, 540px);
+    margin: 25px auto 0;
+}
+
+.scratch-progress-info {
+    display: flex;
+    justify-content: space-between;
+    color: #897A6F;
+    font-size: 11px;
+    margin-bottom: 10px;
+}
+
+.scratch-progress-info span:last-child {
+    color: #78312F;
+    font-weight: 600;
+}
+
+.scratch-progress-track {
+    width: 100%;
+    height: 4px;
+    background: #E6DCCE;
+    overflow: hidden;
+}
+
+.scratch-progress-bar {
+    width: 0%;
+    height: 100%;
+    background: #B69562;
+    transition: width 0.2s ease;
+}
+
+
+/* ===== 8. 結果提示 ===== */
+
+.scratch-result-message {
+    min-height: 24px;
+    text-align: center;
+    color: #78312F;
+    font-family: "Noto Serif TC", serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin: 25px 0;
+}
+
+
+/* ===== 9. 再抽一張按鈕 ===== */
+
+.scratch-again-button {
+    display: block;
+    min-width: 210px;
+    min-height: 48px;
+    margin: 0 auto;
+    padding: 0 25px;
+    background: #78312F;
+    border: 1px solid #78312F;
+    color: #FFFDF9;
+    font-family: "Noto Sans TC", sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.scratch-again-button:hover {
+    background: #54201F;
+    border-color: #54201F;
+    transform: translateY(-2px);
+}
+
+
+/* ===== 10. 注意事項 ===== */
+
+.scratch-note {
+    color: #A09284;
+    font-size: 10px;
+    text-align: center;
+    line-height: 1.8;
+    margin-top: 25px;
+}
+
+
+/* ===== 11. 手機版 ===== */
+
+@media (max-width: 650px) {
+
+    .scratch-section {
+        padding: 75px 6%;
+    }
+
+    .scratch-intro h3 {
+        font-size: 19px;
+    }
+
+    .scratch-card-wrapper {
+        padding: 8px;
+    }
+
+    .scratch-card {
+        aspect-ratio: 1.35 / 1;
+    }
+
+    .scratch-prize {
+        padding: 20px;
+    }
+
+    .scratch-prize h3 {
+        font-size: 23px;
+        letter-spacing: 2px;
+    }
+
+    .scratch-prize > p:not(.scratch-prize-en):not(.scratch-prize-label) {
+        font-size: 10px;
+    }
+
+    .scratch-prize-bottom {
+        left: 22px;
+        right: 22px;
+        bottom: 18px;
+        font-size: 7px;
+    }
+
+    .scratch-cover-symbol {
+        width: 53px;
+        height: 53px;
+        font-size: 35px;
+    }
+
+    .scratch-cover-title {
+        font-size: 18px;
+    }
+
+    .scratch-cover-description {
+        font-size: 7px;
+    }
+
+}

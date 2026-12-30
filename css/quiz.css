@@ -1,0 +1,485 @@
+
+/* =========================================
+   月餅 Wariii｜漢餅人格測驗
+========================================= */
+
+.quiz-page {
+    background: #F8F5EF;
+    color: #54201F;
+    font-family: "Noto Sans TC", sans-serif;
+}
+
+.quiz-main {
+    min-height: 85vh;
+    padding: 65px 20px 90px;
+}
+
+.quiz-heading {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.quiz-eyebrow,
+.result-eyebrow {
+    color: #B69562;
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 700;
+}
+
+.quiz-heading h1 {
+    font-family: "Noto Serif TC", serif;
+    font-size: clamp(30px, 5vw, 48px);
+    margin: 15px 0;
+    letter-spacing: 3px;
+}
+
+.quiz-heading h1 span {
+    color: #9B5146;
+}
+
+.quiz-heading > p:last-child {
+    color: #8D7770;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.quiz-panel {
+    width: 100%;
+    max-width: 760px;
+    margin: auto;
+    background: #FFFDF9;
+    border: 1px solid #E8DDD0;
+    border-radius: 8px;
+    box-shadow: 0 15px 45px rgba(84, 32, 31, 0.06);
+    overflow: hidden;
+}
+
+.hidden {
+    display: none !important;
+}
+
+
+/* ===== 開始畫面 ===== */
+
+.quiz-cover {
+    position: relative;
+    padding: 65px 25px;
+    text-align: center;
+    background:
+        radial-gradient(circle at 10% 10%, #F5E9DC 0, transparent 30%),
+        radial-gradient(circle at 90% 90%, #F1E2D8 0, transparent 30%),
+        #FFFDF9;
+}
+
+.cover-decoration {
+    color: #B69562;
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.cover-small {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #B69562;
+}
+
+.quiz-cover h2 {
+    font-family: "Noto Serif TC", serif;
+    font-size: clamp(28px, 5vw, 42px);
+    line-height: 1.6;
+    margin: 25px 0;
+}
+
+.cover-description {
+    color: #88746B;
+    font-size: 14px;
+    line-height: 2.1;
+}
+
+.cover-cakes {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 35px 0;
+}
+
+.cover-cakes span {
+    font-size: 34px;
+    animation: cakeFloat 3s ease-in-out infinite;
+}
+
+.cover-cakes span:nth-child(2) {
+    animation-delay: .3s;
+}
+
+.cover-cakes span:nth-child(3) {
+    animation-delay: .6s;
+}
+
+.cover-cakes span:nth-child(4) {
+    animation-delay: .9s;
+}
+
+@keyframes cakeFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+.quiz-primary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 3px;
+    background: #7E302D;
+    color: white;
+    font-size: 14px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.quiz-primary-btn:hover {
+    background: #54201F;
+    transform: translateY(-2px);
+}
+
+.cover-note {
+    color: #B4A49A;
+    font-size: 11px;
+    margin-top: 18px;
+}
+
+
+/* ===== 題目畫面 ===== */
+
+#questionScreen {
+    padding: 35px 45px 25px;
+}
+
+.quiz-progress-area {
+    margin-bottom: 45px;
+}
+
+.quiz-progress-info {
+    display: flex;
+    justify-content: space-between;
+    color: #A17D5A;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.quiz-progress-track {
+    height: 5px;
+    background: #F0E7DD;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.quiz-progress-fill {
+    height: 100%;
+    width: 0%;
+    background: #A75C4C;
+    transition: width .35s ease;
+}
+
+.question-category {
+    color: #B69562;
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.question-content h2 {
+    font-family: "Noto Serif TC", serif;
+    font-size: clamp(23px, 4vw, 30px);
+    line-height: 1.7;
+    margin: 15px 0 8px;
+}
+
+.question-hint {
+    color: #A39186;
+    font-size: 13px;
+    margin-bottom: 28px;
+}
+
+.answer-list {
+    display: grid;
+    gap: 13px;
+}
+
+.answer-option {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 20px;
+    background: #FFFCF7;
+    border: 1px solid #E8DDD0;
+    border-radius: 4px;
+    text-align: left;
+    cursor: pointer;
+    color: #65433D;
+    font-size: 14px;
+    line-height: 1.7;
+    transition: .25s;
+}
+
+.answer-option:hover {
+    border-color: #B69562;
+    background: #FAF2E9;
+}
+
+.answer-option.selected {
+    border: 1px solid #8C3D35;
+    background: #F7EAE3;
+    color: #7E302D;
+}
+
+.answer-letter {
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #DCC8B7;
+    border-radius: 50%;
+    color: #A17D5A;
+    font-size: 12px;
+}
+
+.answer-option.selected .answer-letter {
+    background: #7E302D;
+    border-color: #7E302D;
+    color: white;
+}
+
+.question-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 38px;
+    padding-top: 22px;
+    border-top: 1px solid #F0E7DD;
+}
+
+.question-footer button {
+    padding: 11px 18px;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 13px;
+}
+
+.quiz-back-btn {
+    background: transparent;
+    border: 1px solid #DCCFC4;
+    color: #806C61;
+}
+
+.quiz-next-btn {
+    background: #7E302D;
+    border: 1px solid #7E302D;
+    color: white;
+}
+
+.quiz-next-btn:disabled {
+    background: #D5C7BD;
+    border-color: #D5C7BD;
+    cursor: not-allowed;
+}
+
+#answerStatus {
+    color: #A39186;
+    font-size: 11px;
+}
+
+
+/* ===== 結果畫面 ===== */
+
+.result-content {
+    padding: 50px 55px;
+    text-align: center;
+}
+
+.result-icon {
+    width: 105px;
+    height: 105px;
+    display: grid;
+    place-items: center;
+    margin: 25px auto 15px;
+    background: #F7EDE2;
+    border-radius: 50%;
+    font-size: 52px;
+    animation: resultPop .6s ease;
+}
+
+@keyframes resultPop {
+    from {
+        transform: scale(.5);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.result-label {
+    color: #A39186;
+    font-size: 13px;
+}
+
+.result-content h2 {
+    font-family: "Noto Serif TC", serif;
+    font-size: 40px;
+    color: #8C3D35;
+    margin: 8px 0;
+}
+
+.result-slogan {
+    color: #B69562;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-top: 15px;
+}
+
+.result-divider {
+    width: 55px;
+    height: 2px;
+    margin: 30px auto;
+    background: #B69562;
+}
+
+.result-section {
+    text-align: left;
+    padding: 20px 0;
+    border-bottom: 1px solid #EFE5DC;
+}
+
+.result-section h3 {
+    color: #8C3D35;
+    font-family: "Noto Serif TC", serif;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.result-section p {
+    color: #786A62;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.result-product {
+    margin-top: 30px;
+    padding: 25px;
+    background: #F8F1E8;
+    text-align: left;
+}
+
+.product-caption {
+    color: #B69562;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.result-product h3 {
+    font-family: "Noto Serif TC", serif;
+    color: #7E302D;
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+.result-product p:not(.product-caption) {
+    color: #806C61;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.concept-tag {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 5px 9px;
+    border: 1px solid #D8C5AE;
+    color: #9B7957;
+    font-size: 10px;
+}
+
+.result-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 35px;
+}
+
+.quiz-secondary-btn {
+    padding: 14px 25px;
+    background: transparent;
+    border: 1px solid #B69562;
+    color: #8C5B4D;
+    cursor: pointer;
+}
+
+.result-save-note {
+    margin-top: 20px;
+    color: #B4A49A;
+    font-size: 11px;
+}
+
+.quiz-footer {
+    margin-top: 30px;
+}
+
+
+/* ===== 手機版 ===== */
+
+@media (max-width: 600px) {
+
+    .quiz-main {
+        padding: 45px 15px 60px;
+    }
+
+    .quiz-cover {
+        padding: 45px 20px;
+    }
+
+    #questionScreen {
+        padding: 25px 20px;
+    }
+
+    .question-footer {
+        flex-wrap: wrap;
+    }
+
+    #answerStatus {
+        order: 3;
+        width: 100%;
+        text-align: center;
+    }
+
+    .result-content {
+        padding: 35px 23px;
+    }
+
+    .result-content h2 {
+        font-size: 32px;
+    }
+
+    .cover-cakes {
+        gap: 15px;
+    }
+
+    .cover-cakes span {
+        font-size: 28px;
+    }
+}

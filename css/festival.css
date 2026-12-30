@@ -1,0 +1,848 @@
+
+/* =========================================
+   月餅 Wariii
+   LINE GIFT 風格模擬商城
+   Festival CSS
+========================================= */
+
+
+/* ===== 1. 基本設定 ===== */
+
+.line-gift-page {
+    min-height: 100vh;
+    background: #FFFFFF;
+    color: #222222;
+    font-family: "Noto Sans TC", Arial, sans-serif;
+}
+
+.line-gift-page *,
+.line-detail-modal * {
+    box-sizing: border-box;
+}
+
+.line-gift-page button,
+.line-detail-modal button,
+.line-gift-page input {
+    font: inherit;
+}
+
+.line-gift-page button {
+    cursor: pointer;
+}
+
+body.gift-modal-open {
+    overflow: hidden;
+}
+
+
+/* ===== 2. 頂部導覽列 ===== */
+
+.line-header {
+    position: sticky;
+    z-index: 100;
+    top: 0;
+    width: 100%;
+    height: 62px;
+    border-bottom: 1px solid #EEEEEE;
+    background: #FFFFFF;
+}
+
+.line-header-inner {
+    width: min(1120px, 92%);
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+}
+
+.line-logo {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #222222;
+    text-decoration: none;
+}
+
+.line-logo-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 47px;
+    height: 27px;
+    border-radius: 6px;
+    background: #06C755;
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.line-logo-text {
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.line-main-nav {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.line-main-nav a {
+    position: relative;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    color: #666666;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.line-main-nav a:hover,
+.line-main-nav a.nav-active {
+    color: #06A84F;
+}
+
+.line-main-nav a.nav-active::after {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    background: #06C755;
+    content: "";
+}
+
+.line-demo-label {
+    padding: 6px 10px;
+    border-radius: 4px;
+    background: #F4F5F5;
+    color: #888888;
+    font-size: 10px;
+}
+/* ===== 返回首頁按鈕 ===== */
+
+.line-header-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.line-home-link {
+    color: #666666;
+    font-size: 12px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.line-home-link:hover {
+    color: #06A84F;
+}
+
+
+/* ===== 3. 商城內容寬度 ===== */
+
+.line-store-container {
+    width: min(1040px, 92%);
+    margin: 0 auto;
+}
+
+
+/* ===== 4. 品牌標題 ===== */
+
+.line-store-title {
+    padding: 26px 0 24px;
+}
+
+.line-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 25px;
+    color: #999999;
+    font-size: 11px;
+}
+
+.line-brand-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.line-brand-avatar {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border: 1px solid #E9E1D8;
+    border-radius: 50%;
+    background: #F7F1E9;
+    color: #8D4539;
+    font-family: "Noto Serif TC", serif;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.line-brand-subtitle {
+    margin: 0 0 4px;
+    color: #A18B76;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.line-brand-heading h1 {
+    margin: 0;
+    color: #292929;
+    font-family: "Noto Serif TC", serif;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.line-brand-description {
+    margin: 6px 0 0;
+    color: #888888;
+    font-size: 11px;
+}
+
+
+/* ===== 5. 搜尋欄 ===== */
+
+.line-search-area {
+    margin: 0 0 20px;
+}
+
+.line-search-box {
+    height: 46px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 15px;
+    border: 1px solid #E6E6E6;
+    border-radius: 7px;
+    background: #F7F8F8;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.line-search-box:focus-within {
+    border-color: #06C755;
+    background: #FFFFFF;
+}
+
+.line-search-icon {
+    color: #777777;
+    font-size: 24px;
+    line-height: 1;
+}
+
+.line-search-box input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #333333;
+    font-size: 13px;
+}
+
+.line-search-box input::placeholder {
+    color: #AAAAAA;
+}
+
+.line-search-clear {
+    display: none;
+    width: 24px;
+    height: 24px;
+    border: none;
+    border-radius: 50%;
+    background: #E9E9E9;
+    color: #777777;
+    font-size: 17px;
+}
+
+.line-search-clear.show {
+    display: block;
+}
+
+
+/* ===== 6. 分類選單 ===== */
+
+.line-category-area {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    overflow-x: auto;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #EEEEEE;
+}
+
+.line-category {
+    flex-shrink: 0;
+    padding: 9px 18px;
+    border: 1px solid #E5E5E5;
+    border-radius: 30px;
+    background: #FFFFFF;
+    color: #555555;
+    font-size: 12px;
+    transition: all 0.2s;
+}
+
+.line-category:hover {
+    border-color: #06C755;
+    color: #06A84F;
+}
+
+.line-category.active {
+    border-color: #06C755;
+    background: #06C755;
+    color: #FFFFFF;
+}
+
+/* ===== 7. 活動橫幅 ===== */
+
+/* ===== 8. 商品列表標題 ===== */
+
+.line-products-section {
+    padding-top: 42px;
+}
+
+.line-products-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.line-products-heading h2 {
+    margin: 0;
+    color: #292929;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.line-products-heading p {
+    margin: 7px 0 0;
+    color: #999999;
+    font-size: 11px;
+}
+
+.line-products-heading > span {
+    color: #999999;
+    font-size: 11px;
+}
+
+
+/* ===== 9. 商品工具列 ===== */
+
+.line-product-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 22px 0 13px;
+    padding-bottom: 11px;
+    border-bottom: 1px solid #EEEEEE;
+    color: #777777;
+    font-size: 11px;
+}
+
+.line-product-sort {
+    color: #999999;
+}
+
+
+/* ===== 10. 商品卡片 ===== */
+
+.line-product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.line-product-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #EEEEEE;
+    border-radius: 7px;
+    background: #FFFFFF;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.line-product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 22px rgba(0,0,0,0.08);
+}
+
+.line-product-image {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background: #F4F0EC;
+}
+
+.line-product-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.35s;
+}
+
+.line-product-card:hover .line-product-image img {
+    transform: scale(1.04);
+}
+
+.line-product-badge {
+    position: absolute;
+    top: 9px;
+    left: 9px;
+    padding: 5px 8px;
+    border-radius: 3px;
+    background: #06C755;
+    color: #FFFFFF;
+    font-size: 9px;
+}
+
+.line-product-badge.valentine {
+    background: #B86C75;
+}
+
+.line-product-info {
+    padding: 12px 12px 14px;
+}
+
+.line-product-brand {
+    margin: 0 0 6px;
+    color: #999999;
+    font-size: 10px;
+}
+
+.line-product-name {
+    min-height: 42px;
+    margin: 0;
+    color: #333333;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.line-product-description {
+    min-height: 33px;
+    margin: 6px 0 11px;
+    color: #999999;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.line-product-price {
+    display: flex;
+    align-items: baseline;
+    gap: 3px;
+    color: #333333;
+    font-size: 11px;
+}
+
+.line-product-price strong {
+    color: #E04B45;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.line-product-view {
+    margin-top: 11px;
+    padding-top: 10px;
+    border-top: 1px solid #F0F0F0;
+    color: #06A84F;
+    font-size: 10px;
+    text-align: right;
+}
+
+
+/* ===== 11. 空白搜尋結果 ===== */
+
+.line-empty-state {
+    padding: 65px 15px;
+    text-align: center;
+}
+
+.line-empty-icon {
+    color: #AAAAAA;
+    font-size: 42px;
+}
+
+.line-empty-state h3 {
+    margin: 10px 0;
+    color: #444444;
+    font-size: 17px;
+}
+
+.line-empty-state p {
+    color: #999999;
+    font-size: 12px;
+}
+
+.line-empty-state button {
+    margin-top: 13px;
+    padding: 9px 19px;
+    border: 1px solid #06C755;
+    border-radius: 5px;
+    background: #FFFFFF;
+    color: #06A84F;
+    font-size: 12px;
+}
+
+.line-empty-state button:hover {
+    background: #06C755;
+    color: #FFFFFF;
+}
+
+
+/* ===== 12. 品牌頁尾 ===== */
+
+.line-brand-footer {
+    margin-top: 65px;
+    padding: 32px 15px;
+    border-top: 1px solid #EEEEEE;
+    text-align: center;
+}
+
+.line-brand-footer-logo {
+    color: #7D3A31;
+    font-family: "Noto Serif TC", serif;
+    font-size: 22px;
+    letter-spacing: 4px;
+}
+
+.line-brand-footer p {
+    margin: 10px 0;
+    color: #888888;
+    font-size: 11px;
+}
+
+.line-brand-footer span {
+    color: #BBBBBB;
+    font-size: 9px;
+}
+
+
+/* ===== 13. 商品詳情視窗 ===== */
+
+.line-detail-modal {
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    display: none;
+    justify-content: flex-end;
+}
+
+.line-detail-modal.show {
+    display: flex;
+}
+
+.line-detail-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.48);
+    animation: lineOverlayIn 0.2s ease;
+}
+
+@keyframes lineOverlayIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.line-detail-panel {
+    position: relative;
+    z-index: 2;
+    width: min(500px, 100%);
+    height: 100%;
+    overflow-y: auto;
+    background: #FFFFFF;
+    box-shadow: -8px 0 30px rgba(0,0,0,0.12);
+    animation: linePanelIn 0.3s ease;
+}
+
+@keyframes linePanelIn {
+    from {
+        transform: translateX(100%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+.line-detail-close {
+    position: absolute;
+    z-index: 5;
+    top: 14px;
+    right: 14px;
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.92);
+    color: #444444;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.line-detail-image-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 0.82;
+    overflow: hidden;
+    background: #F3F0EC;
+}
+
+.line-detail-image-wrap img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.line-detail-badge {
+    position: absolute;
+    bottom: 14px;
+    left: 16px;
+    padding: 6px 10px;
+    border-radius: 3px;
+    background: #06C755;
+    color: #FFFFFF;
+    font-size: 10px;
+}
+
+.line-detail-content {
+    padding: 23px 25px 35px;
+}
+
+.line-detail-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 13px;
+    color: #777777;
+    font-size: 11px;
+}
+
+.line-detail-brand-icon {
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #F4EDE5;
+    color: #854A3D;
+    font-family: "Noto Serif TC", serif;
+}
+
+.line-detail-content h2 {
+    margin: 0;
+    color: #252525;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.line-detail-price {
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+    margin-top: 13px;
+    color: #E04B45;
+}
+
+.line-detail-price span {
+    font-size: 12px;
+}
+
+.line-detail-price strong {
+    font-size: 25px;
+}
+
+.line-detail-divider {
+    height: 1px;
+    margin: 22px 0;
+    background: #EEEEEE;
+}
+
+.line-detail-section {
+    padding: 15px 0;
+    border-bottom: 1px solid #F0F0F0;
+}
+
+.line-detail-section h3 {
+    margin: 0 0 10px;
+    color: #333333;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.line-detail-section p {
+    margin: 0;
+    color: #777777;
+    font-size: 12px;
+    line-height: 2;
+    white-space: pre-line;
+}
+
+.line-detail-message {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 22px;
+    padding: 14px;
+    border-radius: 5px;
+    background: #F5F9F6;
+    color: #56836A;
+}
+
+.line-detail-message span {
+    font-size: 19px;
+}
+
+.line-detail-message p {
+    margin: 0;
+    font-size: 11px;
+}
+
+.line-detail-demo-note {
+    margin-top: 17px;
+    color: #AAAAAA;
+    font-size: 10px;
+    text-align: center;
+}
+
+
+/* ===== 14. 平板 ===== */
+
+@media (max-width: 850px) {
+
+    .line-product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+
+/* ===== 15. 手機 ===== */
+
+@media (max-width: 600px) {
+
+    .line-header {
+        height: 55px;
+    }
+
+    .line-header-inner {
+        width: 92%;
+    }
+
+    .line-main-nav {
+        gap: 13px;
+    }
+
+    .line-main-nav a {
+        font-size: 11px;
+    }
+
+    .line-demo-label {
+        display: none;
+    }
+
+    .line-logo-text {
+        font-size: 16px;
+    }
+
+    .line-store-container {
+        width: 92%;
+    }
+
+    .line-store-title {
+        padding-top: 20px;
+    }
+
+    .line-brand-heading h1 {
+        font-size: 19px;
+    }
+
+    .line-brand-avatar {
+        width: 49px;
+        height: 49px;
+        font-size: 21px;
+    }
+
+    .line-brand-description {
+        font-size: 10px;
+    }
+
+    .line-products-section {
+        padding-top: 32px;
+    }
+
+    .line-products-heading h2 {
+        font-size: 17px;
+    }
+
+    .line-product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 11px;
+    }
+
+    .line-product-info {
+        padding: 10px;
+    }
+
+    .line-product-name {
+        min-height: 40px;
+        font-size: 12px;
+    }
+
+    .line-product-description {
+        font-size: 9px;
+    }
+
+    .line-product-price strong {
+        font-size: 15px;
+    }
+
+    .line-detail-panel {
+        width: 100%;
+    }
+
+    .line-detail-image-wrap {
+        aspect-ratio: 1 / 0.85;
+    }
+
+    .line-detail-content {
+        padding: 20px;
+    }
+    
+    .line-header-right {
+        gap: 0;
+    }
+
+    .line-home-link {
+        font-size: 10px;
+        white-space: nowrap;
+    }
+}
+
+
+/* ===== 16. 輔助設定 ===== */
+
+[hidden] {
+    display: none !important;
+}

@@ -1,0 +1,507 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>趣味遊戲｜月餅 Wariii</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/games.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="games-page">
+
+    <!-- ===== 導覽列 ===== -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a href="../index.html" class="brand">
+                <span class="brand-en">JIU ZHEN NAN CONCEPT</span>
+                <span class="brand-name">月餅 Wariii</span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="../index.html" class="nav-link">首頁</a>
+                <a href="culture.html" class="nav-link">文化傳承</a>
+                <a href="customize.html" class="nav-link">心意客製</a>
+                <a href="games.html" class="nav-link active">趣味遊戲</a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="開啟選單">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- ===== 1. 遊戲主視覺 ===== -->
+        <section class="games-hero">
+
+            <div class="games-hero-content">
+
+                <p class="section-en">A LITTLE SURPRISE FOR YOU</p>
+
+                <h1>
+                    讓日常多一點<br>
+                    <span>意想不到的驚喜。</span>
+                </h1>
+
+                <p class="games-hero-description">
+                    有時候，一份小小的祝福，就能讓平凡的一天變得不一樣。
+                    <br>
+                    抽一張籤、刮開一份驚喜，收藏生活中的美好時刻。
+                </p>
+
+                <a href="#game-list" class="gold-button">
+                    探索今日遊戲
+                    <span>→</span>
+                </a>
+
+            </div>
+
+            <div class="games-hero-decoration">
+                <div class="hero-circle"></div>
+
+                <div class="hero-card">
+                    <p class="hero-card-en">A LITTLE WISH</p>
+                    <div class="hero-card-line"></div>
+                    <p class="hero-card-title">心有所願</p>
+                    <p class="hero-card-subtitle">美好正在發生</p>
+                    <div class="hero-card-bottom">JIU ZHEN NAN</div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ===== 2. 遊戲選單 ===== -->
+        <section class="game-list-section" id="game-list">
+
+            <div class="section-heading">
+                <p class="section-en">DISCOVER YOUR MOMENT</p>
+                <h2>挑選一份今日的小驚喜</h2>
+                <p>不同的遊戲，收藏不同的心情。</p>
+            </div>
+
+            <div class="game-cards">
+
+                <!-- 遊戲一：解憂運勢籤 -->
+                <article class="game-card game-card-featured">
+
+                    <div class="game-card-number">01</div>
+
+                    <div class="game-card-content">
+                        <p class="game-card-en">DAILY WISH</p>
+                        <h3>解憂運勢籤</h3>
+
+                        <p>
+                            抽取一張專屬於今天的祝福籤，
+                            讓文字陪你整理心情，迎接接下來的日子。
+                        </p>
+
+                        <a href="#fortune-game" class="text-link">
+                            立即抽籤 <span>→</span>
+                        </a>
+                    </div>
+
+                    <div class="game-card-decoration fortune-decoration">
+                        <div class="fortune-paper">
+                            <span>今日</span>
+                            <strong>好運</strong>
+                            <span>降臨</span>
+                        </div>
+                    </div>
+
+                </article>
+
+
+                <!-- 遊戲二：幸運刮刮卡 -->
+                <article class="game-card">
+
+                    <div class="game-card-number">02</div>
+
+                    <div class="game-card-content">
+                        <p class="game-card-en">LUCKY SCRATCH</p>
+                        <h3>幸運刮刮卡</h3>
+
+                        <p>
+                            刮開表面的神秘圖層，
+                            看看今天會收到什麼意想不到的小驚喜。
+                        </p>
+
+                        <a href="#scratch-game" class="text-link">
+                            開始刮刮樂 <span>→</span>
+                        </a>
+                    </div>
+
+                    <div class="game-card-decoration scratch-decoration">
+                        <div class="scratch-paper">
+                            <span>SCRATCH</span>
+                            <strong>?</strong>
+                            <span>YOUR LUCK</span>
+                        </div>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===== 3. 解憂運勢籤遊戲 ===== -->
+        <section class="fortune-section" id="fortune-game">
+
+            <div class="fortune-container">
+
+                <div class="section-heading">
+                    <p class="section-en">A WISH JUST FOR YOU</p>
+                    <h2>今日解憂運勢籤</h2>
+                    <p>靜下心來，抽一張屬於你的祝福。</p>
+                </div>
+
+
+                <!-- 抽籤前 -->
+                <div class="fortune-stage" id="fortuneStage">
+
+                    <div class="fortune-intro" id="fortuneIntro">
+
+                        <div class="fortune-seal">願</div>
+
+                        <p class="fortune-intro-title">
+                            今日的你，想收到什麼祝福？
+                        </p>
+
+                        <p class="fortune-intro-description">
+                            不需要想得太多，<br>
+                            選一個當下的心情，讓祝福陪伴你。
+                        </p>
+
+
+                        <div class="mood-options">
+
+                            <button class="mood-button" data-mood="school">
+                                <span>今天想轟炸學校</span>
+                                <small>我宣布今天放假嘿嘿</small>
+                            </button>
+
+                            <button class="mood-button" data-mood="boss">
+                                <span>霹靂卡霹靂拉拉，討厭的人變成狗</span>
+                                <small>急需魔法加持</small>
+                            </button>
+
+                            <button class="mood-button" data-mood="lazy">
+                                <span>想躺平一下</span>
+                                <small>今天不想努力了</small>
+                            </button>
+
+                            <button class="mood-button" data-mood="battery">
+                                <span>電量只剩 1%</span>
+                                <small>身心都需要充電</small>
+                            </button>
+
+                            <button class="mood-button" data-mood="social">
+                                <span>社交電量耗盡</span>
+                                <small>只想安靜待著</small>
+                            </button>
+
+                            <button class="mood-button" data-mood="busy">
+                                <span>事情好多好煩</span>
+                                <small>腦袋塞滿待辦事項</small>
+                            </button>
+
+                            <button class="mood-button" data-mood="choice">
+                                <span>選擇困難中</span>
+                                <small>每條路都不知道怎麼選</small>
+                            </button>
+
+                            <button class="mood-button" data-mood="overthink">
+                                <span>有點小內耗</span>
+                                <small>一直忍不住想太多</small>
+                            </button>
+
+                            <button class="mood-button" data-mood="recognition">
+                                <span>想被肯定一下</span>
+                                <small>希望有人看見我的努力</small>
+                            </button>
+
+                            <button class="mood-button" data-mood="lucky">
+                                <span>期待好事發生</span>
+                                <small>想收下一點小幸運</small>
+                            </button>
+
+                            <button class="mood-button" data-mood="love">
+                                <span>暈船仔上線</span>
+                                <small>今天特別想念某個人</small>
+                            </button>
+
+                            <button class="mood-button" data-mood="improve">
+                                <span>想偷偷變厲害</span>
+                                <small>默默努力、等待進步</small>
+                            </button>
+
+                            <button class="mood-button" data-mood="energy">
+                                <span>今天超有能量</span>
+                                <small>感覺什麼都能做到</small>
+                            </button>
+
+                            <button class="mood-button" data-mood="happy">
+                                <span>只想當個快樂的人</span>
+                                <small>不想煩惱太多</small>
+                            </button>
+
+                        </div>
+
+
+                        <button class="draw-button" id="drawButton" disabled>
+                            請先選擇今日心情
+                        </button>
+
+                    </div>
+
+
+                    <!-- 抽籤結果 -->
+                    <div class="fortune-result" id="fortuneResult" hidden>
+
+                        <p class="result-label">YOUR DAILY WISH</p>
+
+                        <div class="result-card">
+
+                            <div class="result-card-top">
+                                <span>JIU ZHEN NAN</span>
+                                <span>DAILY FORTUNE</span>
+                            </div>
+
+                            <div class="result-card-line"></div>
+
+                            <p class="result-level" id="resultLevel"></p>
+
+                            <h3 class="result-title" id="resultTitle"></h3>
+
+                            <p class="result-poem" id="resultPoem"></p>
+
+                            <div class="result-card-line"></div>
+
+                            <p class="result-message" id="resultMessage"></p>
+
+                            <div class="result-recommendation">
+                                <span class="recommendation-label">今日心意推薦</span>
+                                <strong id="resultPastry"></strong>
+                                <p id="resultPastryReason"></p>
+                            </div>
+
+                            <div class="result-card-bottom">
+                                <span>願你今日順心</span>
+                                <span>WISH YOU WELL</span>
+                            </div>
+
+                        </div>
+
+                        <div class="result-actions">
+
+                            <button class="draw-again-button" id="drawAgainButton">
+                                再抽一張
+                            </button>
+
+                            <button class="share-button" id="shareButton">
+                                複製我的今日祝福
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <p class="fortune-note">
+                    ※ 運勢籤內容為互動體驗設計，僅供趣味參考。
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===== 4. 幸運刮刮卡遊戲 ===== -->
+        <section class="scratch-section" id="scratch-game">
+
+            <div class="scratch-container">
+
+                <div class="section-heading">
+                    <p class="section-en">A LITTLE SURPRISE FOR YOU</p>
+                    <h2>今日幸運刮刮卡</h2>
+                    <p>刮開神秘塗層，看看今天有什麼驚喜等著你。</p>
+                </div>
+
+                <!-- 刮刮卡說明 -->
+                <div class="scratch-intro">
+                    <p class="scratch-intro-en">REVEAL YOUR LUCK</p>
+                    <h3>每一份驚喜，都值得期待。</h3>
+                    <p>使用滑鼠或手指，在卡片上滑動刮開金色塗層。</p>
+                </div>
+
+
+                <!-- 刮刮卡本體 -->
+                <div class="scratch-card-wrapper">
+
+                    <div class="scratch-card" id="scratchCard">
+
+                        <!-- 刮開後顯示的獎項 -->
+                        <div class="scratch-prize" id="scratchPrize">
+
+                            <p class="scratch-prize-en">JIU ZHEN NAN</p>
+
+                            <div class="scratch-prize-line"></div>
+
+                            <p class="scratch-prize-label">YOUR LUCKY GIFT</p>
+
+                            <h3 id="scratchPrizeTitle">今日的小驚喜</h3>
+
+                            <p id="scratchPrizeDescription">
+                                每一份心意，都有它的美好。
+                            </p>
+
+                            <div class="scratch-prize-bottom">
+                                <span>MOONCAKE WARIII</span>
+                                <span>GOOD LUCK</span>
+                            </div>
+
+                        </div>
+
+
+                        <!-- Canvas 刮刮圖層 -->
+                        <canvas
+                            id="scratchCanvas"
+                            aria-label="使用滑鼠或手指刮開刮刮卡">
+                        </canvas>
+
+
+                        <!-- 刮刮提示文字：由 HTML 顯示，Canvas 不重複繪製文字 -->
+                        <div class="scratch-cover-hint" id="scratchHint">
+
+                            <p class="scratch-cover-en">
+                                A LITTLE SURPRISE
+                            </p>
+
+                            <div class="scratch-cover-symbol">?</div>
+
+                            <p class="scratch-cover-title">
+                                刮開看看
+                            </p>
+
+                            <p class="scratch-cover-description">
+                                SCRATCH TO REVEAL
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 操作提示 -->
+                <p class="scratch-instruction" id="scratchInstruction">
+                    <span>✦</span>
+                    用手指或滑鼠滑動卡片，即可揭曉今日驚喜
+                </p>
+
+
+                <!-- 刮開進度 -->
+                <div class="scratch-progress-area">
+
+                    <div class="scratch-progress-info">
+                        <span>驚喜揭曉進度</span>
+                        <span id="scratchProgressText">0%</span>
+                    </div>
+
+                    <div class="scratch-progress-track">
+                        <div
+                            class="scratch-progress-bar"
+                            id="scratchProgressBar">
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- 遊戲結果提示 -->
+                <p
+                    class="scratch-result-message"
+                    id="scratchResultMessage"
+                    aria-live="polite">
+                    今天的幸運，等你親手揭曉。
+                </p>
+
+
+                <!-- 重新抽卡 -->
+                <button class="scratch-again-button" id="scratchAgainButton">
+                    再抽一張刮刮卡
+                </button>
+
+
+                <p class="scratch-note">
+                    ※ 本遊戲為品牌互動概念展示，獎項內容僅供趣味體驗，並非實際兌換優惠。
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===== 5. 結尾引言 ===== -->
+        <section class="games-ending">
+
+            <p class="section-en">A LITTLE GIFT, A LITTLE LOVE</p>
+
+            <h2>
+                不只是收到一份禮物，<br>
+                更是記住一份心意。
+            </h2>
+
+            <a href="customize.html" class="gold-button">
+                製作專屬心意禮盒
+                <span>→</span>
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+
+        <div class="footer-inner">
+            <p class="footer-brand">月餅 Wariii</p>
+            <p class="footer-en">JIU ZHEN NAN CONCEPT</p>
+
+            <p class="footer-copy">
+                © <span id="currentYear"></span> Mooncake Wariii. Concept Design.
+            </p>
+        </div>
+
+    </footer>
+
+
+    <button class="back-to-top" id="backToTop" aria-label="回到頂部">
+        ↑
+    </button>
+
+
+    <script src="../js/games.js"></script>
+
+</body>
+</html>

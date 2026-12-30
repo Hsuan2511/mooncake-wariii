@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>你是哪一種漢餅人？｜月餅 Wariii</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/quiz.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;900&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="quiz-page">
+
+    <!-- 導覽列 -->
+    <nav class="navbar">
+        <a href="../index.html" class="brand">
+            <span class="brand-main">月餅 Wariii</span>
+            <span class="brand-sub">JIU ZHEN NAN CONCEPT</span>
+        </a>
+
+        <div class="nav-menu" id="navMenu">
+            <a href="../index.html" class="nav-link">首頁</a>
+            <a href="culture.html" class="nav-link">文化探索</a>
+            <a href="landmark.html" class="nav-link">城市集章</a>
+            <a href="customize.html" class="nav-link">心意客製</a>
+            <a href="games.html" class="nav-link">趣味遊戲</a>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="開啟選單">
+            ☰
+        </button>
+    </nav>
+
+
+    <main class="quiz-main">
+
+        <!-- 頂部標題 -->
+        <div class="quiz-heading">
+            <p class="quiz-eyebrow">A LITTLE TASTE OF YOU</p>
+            <h1>你是哪一種<span>漢餅人？</span></h1>
+            <p>從日常選擇，找到藏在你性格裡的漢餅故事。</p>
+        </div>
+
+
+        <!-- 開始畫面 -->
+        <section class="quiz-panel" id="startScreen">
+
+            <div class="quiz-cover">
+                <div class="cover-decoration">✦</div>
+
+                <p class="cover-small">DISCOVER YOUR MOONCAKE PERSONALITY</p>
+
+                <h2>一口漢餅，<br>認識真正的自己。</h2>
+
+                <p class="cover-description">
+                    有人像鳳梨酥，溫暖又樂於分享；<br>
+                    有人像蛋黃酥，細膩而有自己的堅持。<br>
+                    七道生活情境，探索你的漢餅人格。
+                </p>
+
+                <div class="cover-cakes">
+                    <span>🍍</span>
+                    <span>🥮</span>
+                    <span>🌿</span>
+                    <span>🎁</span>
+                </div>
+
+                <button class="quiz-primary-btn" id="startBtn">
+                    開始探索我的漢餅人格
+                    <span>→</span>
+                </button>
+
+                <p class="cover-note">約 2 分鐘完成｜純趣味性格測驗</p>
+            </div>
+
+        </section>
+
+
+        <!-- 測驗題目畫面 -->
+        <section class="quiz-panel hidden" id="questionScreen">
+
+            <div class="quiz-progress-area">
+                <div class="quiz-progress-info">
+                    <span id="questionNumber">QUESTION 01 / 07</span>
+                    <span id="progressPercent">14%</span>
+                </div>
+
+                <div class="quiz-progress-track">
+                    <div class="quiz-progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+
+            <div class="question-content">
+
+                <p class="question-category" id="questionCategory">
+                    LIFE & PERSONALITY
+                </p>
+
+                <h2 id="questionTitle"></h2>
+
+                <p class="question-hint">
+                    選擇最接近你真實想法的答案。
+                </p>
+
+                <div class="answer-list" id="answerList">
+                    <!-- 由 JavaScript 動態產生選項 -->
+                </div>
+
+            </div>
+
+            <div class="question-footer">
+                <button class="quiz-back-btn" id="prevBtn">
+                    ← 上一題
+                </button>
+
+                <span id="answerStatus">請選擇一個答案</span>
+
+                <button class="quiz-next-btn" id="nextBtn" disabled>
+                    下一題 →
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- 結果畫面 -->
+        <section class="quiz-panel hidden" id="resultScreen">
+
+            <div class="result-content">
+
+                <p class="result-eyebrow">YOUR MOONCAKE PERSONALITY</p>
+
+                <div class="result-icon" id="resultIcon">🍍</div>
+
+                <p class="result-label">你的漢餅人格是</p>
+
+                <h2 id="resultTitle">鳳梨酥人</h2>
+
+                <p class="result-slogan" id="resultSlogan"></p>
+
+                <div class="result-divider"></div>
+
+                <div class="result-section">
+                    <h3>✦ 你的性格故事</h3>
+                    <p id="resultDescription"></p>
+                </div>
+
+                <div class="result-section">
+                    <h3>✦ 漢餅文化連結</h3>
+                    <p id="resultCulture"></p>
+                </div>
+
+                <div class="result-section">
+                    <h3>✦ 你的送禮風格</h3>
+                    <p id="resultGift"></p>
+                </div>
+
+                <div class="result-product">
+                    <p class="product-caption">YOUR MATCHING GIFT</p>
+                    <h3 id="resultProduct"></h3>
+                    <p id="resultProductDescription"></p>
+                    <span class="concept-tag">品牌概念示意推薦</span>
+                </div>
+
+                <div class="result-actions">
+                    <button class="quiz-primary-btn" id="shareBtn">
+                        分享我的漢餅人格
+                    </button>
+
+                    <button class="quiz-secondary-btn" id="retryBtn">
+                        再測驗一次
+                    </button>
+                </div>
+
+                <p class="result-save-note" id="saveNote">
+                    本次測驗結果已保存在此裝置。
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer quiz-footer">
+        <div class="footer-bottom">
+            <p>© <span id="currentYear"></span> 月餅 Wariii</p>
+            <p>一塊漢餅，一份心意。</p>
+        </div>
+    </footer>
+
+
+    <script src="../js/quiz.js"></script>
+
+</body>
+</html>
